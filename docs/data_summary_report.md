@@ -1,39 +1,51 @@
-Data Summary Report — Painel de Infraestrutura Digital no Brasil
+# Data Summary Report — Painel de Infraestrutura Digital
 
-ODS 9 | TP4 e Integração com LLM Local
+## 1. Fontes de Dados
 
-1. Fontes de Dados
+O projeto utiliza dados de cobertura móvel 4G das 27 unidades federativas brasileiras, informações geográficas das capitais e notícias sobre telecomunicações coletadas por web scraping.
 
-O projeto utiliza dados de cobertura móvel 4G das 27 unidades federativas, organizados em arquivos CSV, além de informações sobre capitais brasileiras e notícias de telecomunicações coletadas por web scraping.
+As principais bases são `cobertura_estados_4g_anatel_mar2026.csv`, `capitais_referencia.csv` e `noticias_anatel.csv`.
 
-As principais bases são cobertura_estados_4g_anatel_mar2026.csv, noticias_anatel.csv.
-
-2. Preparação e Processamento
+## 2. Preparação e Processamento
 
 Os dados são carregados e organizados com Pandas para visualização em gráficos, tabelas e mapas interativos no Streamlit, utilizando Folium para representação geográfica.
 
-As informações também são disponibilizadas por endpoints FastAPI, permitindo consultas estruturadas.
+O FastAPI disponibiliza endpoints para consultas e processamento de informações.
 
-3. Coleta de Notícias
+## 3. Coleta de Notícias
 
-A coleta utiliza Requests e BeautifulSoup para extrair conteúdos relacionados à Anatel e ao setor de telecomunicações.
+A coleta utiliza Requests e BeautifulSoup para extrair notícias relacionadas à Anatel e ao setor de telecomunicações.
 
-Os resultados são armazenados em CSV, permitindo consultas e futuras análises com inteligência artificial.
+Os resultados são armazenados em CSV, permitindo sua utilização no dashboard e em futuras análises.
 
-4. Processamento com LLM
+## 4. Processamento com LLM
 
-Foi integrado o modelo Qwen2.5-0.5B-Instruct, utilizando Transformers e PyTorch para geração local de textos.
+Foi integrado o modelo **Qwen2.5-0.5B-Instruct**, utilizando Transformers e PyTorch para geração local de textos.
 
-A rota POST /processar_texto recebe entradas de 15 a 1.500 caracteres, realiza o processamento e retorna um JSON com texto original, tipo de análise e resultado.
+A rota `POST /processar_texto` recebe textos de 15 a 1.500 caracteres e retorna um JSON contendo texto original, tipo de análise e resultado.
 
-A execução offline foi testada com sucesso, sem necessidade de APIs externas para inferência.
+O modelo foi testado localmente, sem necessidade de APIs externas durante a inferência.
 
-5. Validação dos Dados e Respostas
+## 5. Agente Inteligente e Engenharia de Prompts
 
-O Pydantic valida as entradas e a estrutura das respostas da API. O FastAPI utiliza códigos HTTP 422, 500 e 503 para identificar entradas inválidas e falhas de processamento ou carregamento do modelo.
+Foi desenvolvido um agente de apoio à decisão utilizando Qwen, LangChain e Pandas.
 
-A validação dos valores de cobertura com a fonte oficial da Anatel permanece como uma etapa de conferência dos dados.
+O agente possui três ferramentas: consulta de cobertura por UF, identificação das cinco menores coberturas e identificação das cinco maiores coberturas.
 
-6. Resultado
+A engenharia de prompts permite que o Qwen classifique perguntas, selecione ferramentas e gere análises e recomendações utilizando os dados consultados.
 
-O projeto reúne indicadores de infraestrutura digital, visualizações interativas, coleta de notícias e processamento local de linguagem natural, formando uma base para futuras aplicações de IA em telecomunicações.
+O agente foi integrado ao dashboard Streamlit, permitindo interação com o usuário.
+
+## 6. Validação
+
+O Pydantic valida entradas e saídas da API. O FastAPI utiliza os códigos HTTP 422, 500 e 503 para identificar entradas inválidas, falhas de geração e indisponibilidade do modelo.
+
+Foram realizados testes funcionais do agente no Streamlit, incluindo consultas de rankings e de uma UF específica.
+
+A conferência dos valores de cobertura com as fontes oficiais da Anatel permanece pendente.
+
+## 7. Resultado
+
+O projeto integra coleta de dados, preparação com Pandas, visualização interativa, API REST e inteligência artificial local.
+
+O agente auxilia na interpretação dos indicadores de cobertura 4G e na elaboração de recomendações relacionadas à inclusão digital, contribuindo para os objetivos do ODS 9.
