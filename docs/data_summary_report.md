@@ -44,8 +44,6 @@ O Pydantic valida entradas e saídas da API. O FastAPI utiliza os códigos HTTP 
 
 Foram realizados testes funcionais do agente no Streamlit, incluindo consultas de rankings e de uma UF específica.
 
-A conferência dos valores de cobertura com as fontes oficiais da Anatel permanece pendente.
-
 ## 7. Resultado
 
 O projeto integra coleta de dados, preparação com Pandas, visualização interativa, API REST e inteligência artificial local.

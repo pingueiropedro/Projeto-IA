@@ -9,4 +9,4 @@ fastapi
 uvicorn
 langchain-core
 transformers 
-pytorch
+torch
