@@ -8,3 +8,5 @@ streamlit-folium
 fastapi
 uvicorn
 langchain-core
+transformers 
+pytorch
