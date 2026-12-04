@@ -4,7 +4,9 @@
 
 O projeto utiliza dados de cobertura móvel 4G das 27 unidades federativas brasileiras, informações geográficas das capitais e notícias sobre telecomunicações coletadas por web scraping.
 
-As principais bases são `cobertura_estados_4g_anatel_mar2026.csv`, `capitais_referencia.csv` e `noticias_anatel.csv`.
+As principais bases são `cobertura_estados_4g_anatel_mar2026.csv` ` e `noticias_anatel.csv`.
+
+O projeto se inspirou nos painéis públicos da [Anatel](https://www.anatel.gov.br/paineis/acessos/banda-larga-fixa). sobre telecomunicações. Para a análise de conectividade móvel, reuni manualmente em um arquivo CSV os indicadores de cobertura 4G das 27 unidades federativas, referentes a março de 2026. Essa base alimenta o painel do projeto e permite comparar a cobertura entre as UFs e identificar desigualdades regionais de acesso à rede móvel.
 
 ## 2. Preparação e Processamento
 

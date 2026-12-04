@@ -1,4 +1,4 @@
-Apresentação e Argumentação — TP5
+# Apresentação e Argumentação
 
 O projeto Painel de Infraestrutura Digital no Brasil busca facilitar a análise das desigualdades de cobertura 4G entre as 27 unidades federativas, contribuindo para o ODS 9.
 
@@ -12,7 +12,7 @@ O agente foi integrado ao dashboard Streamlit e testado com consultas reais ao C
 
 O projeto demonstra o ciclo de Ciência de Dados, desde a coleta e preparação até a análise e apresentação dos resultados, contribuindo para discussões sobre inclusão digital, infraestrutura e responsabilidade social (ESG).
 
-Insights dos dados — ODS 9 e ESG
+## Insights dos dados — ODS 9 e ESG
 
 A análise dos dados de cobertura 4G identificou o Distrito Federal (99,75%), São Paulo (99,24%) e Rio de Janeiro (99,04%) como as três unidades federativas com maiores percentuais na consulta realizada.
 
