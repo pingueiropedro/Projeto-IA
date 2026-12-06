@@ -1,6 +1,6 @@
 # Painel de Infraestrutura Digital no Brasil
 
-**ODS 9 — Indústria, Inovação e Infraestrutura**
+**ESG & ODS 9 — Indústria, Inovação e Infraestrutura**
 
 ## 1. Escopo do Projeto
 
@@ -29,7 +29,7 @@ Também contempla a integração do modelo Qwen2.5-0.5B-Instruct, com execução
 
 O agente inteligente deve selecionar ferramentas de consulta, recuperar informações do CSV e gerar análises fundamentadas nos dados. Seu funcionamento é avaliado por testes de consultas, rankings e respostas no Streamlit.
 
-## 5. ODS e Público-Alvo
+## 5. ESG/ODS e Público-Alvo
 
 O projeto está alinhado ao ODS 9, contribuindo para estudos sobre infraestrutura, inovação e conectividade.
 
@@ -62,10 +62,10 @@ O agente foi integrado ao Streamlit, permitindo interação direta com o usuári
 
 O projeto contempla coleta de dados, preparação com Pandas, análise exploratória, visualização, integração com API, implementação de IA e testes funcionais.
 
-A conferência dos indicadores com as fontes oficiais permanece necessária para garantir a confiabilidade dos resultados.
+A conferência dos indicadores com as fontes oficiais se encontra na primeira pagina do dashboard.
 
 ## 9. Resultados
 
-Foi desenvolvido um dashboard integrado a serviços FastAPI e a um agente de inteligência artificial local.
+Foi desenvolvido um dashboard Streamlit integrado a serviços FastAPI e a um agente de inteligência artificial local.
 
 O sistema permite consultar indicadores de cobertura 4G e gerar análises que auxiliam na compreensão das desigualdades de conectividade no Brasil.

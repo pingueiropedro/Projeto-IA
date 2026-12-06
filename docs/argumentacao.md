@@ -1,6 +1,6 @@
-# Apresentação e Argumentação
+# Apresentação e Argumentação - ODS 9 e ESG
 
-O projeto Painel de Infraestrutura Digital no Brasil busca facilitar a análise das desigualdades de cobertura 4G entre as 27 unidades federativas, contribuindo para o ODS 9.
+O projeto Painel de Infraestrutura Digital no Brasil busca facilitar a análise das desigualdades de cobertura 4G entre as 27 unidades federativas, contribuindo para o ODS 9 e ESG.
 
 A solução utiliza Pandas para processamento dos dados, Streamlit para visualização, FastAPI para disponibilização de serviços e Requests e BeautifulSoup para coleta de notícias.
 
